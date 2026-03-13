@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 
 1. [What is GitHub?](#What-is-GitHub?)
 2. [Prerequisites](#prerequisites)
