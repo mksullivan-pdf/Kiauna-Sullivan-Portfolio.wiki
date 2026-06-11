@@ -79,8 +79,8 @@ Here's an example of HTML code that you can easily copy and use.
 >_Figure 6: Navigating to Page Settings_
 
 **3.** Under the "Build and Deployment," section ensure selected settings are:
-> Source: Deploy from a branch
-> Branch: Main
+1. Source: Deploy from a branch
+2. Branch: Main
 
 Once verified, click "Save."
 
