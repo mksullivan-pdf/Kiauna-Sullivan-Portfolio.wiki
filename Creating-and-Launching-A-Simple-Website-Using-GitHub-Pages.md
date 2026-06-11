@@ -16,20 +16,20 @@ GitHub is a cloud-based platform designed for developers to store and organize t
 While a standard GitHub repository will primarily display your code as text, GitHub Pages is a feature that acts as a "bridge" between your code and a live URL. Every time you "commit" a change to your repository, GitHub will automatically update the live website. This integration helps your coding and publishing processes work together seamlessly
 
 ## Prerequisites
-1. A GitHub Account
-2. A Web Browser
-3. A Stable Internet Connection
+1. GitHub Account
+2. Desired Web Browser
+3. Stable Internet Connection
 
 ## Creating A Repository
 
-**1.** Once signing into GitHub, navigate to your repository.
+**1.** After you sign into GitHub, navigate to your repository.
 <img width="1063" height="637" alt="github home screen" src="https://github.com/user-attachments/assets/326d59fd-5ca4-45b9-86c5-a790f17089ef" />
 
 >_Figure 1: GitHub Home Page_
 
-**2.** Click "New repository"
+**2.** Click "New repository."
 
-**3.** Name your repository and a description if you desire. Under the "Configuration" Section, ensure that you switch "Add README" to "On."
+**3.** Name your repository and a description. Under the "Configuration" section, verify that the "Add README" switch is set to "On."
 <img width="628" height="633" alt="2-3 name your repository" src="https://github.com/user-attachments/assets/c205cd71-b843-44fd-be51-deeeed044876" />
 
 >_Figure 2: Establishing Your Repository_
@@ -43,7 +43,7 @@ While a standard GitHub repository will primarily display your code as text, Git
 
 >_Figure 3: Adding Files_
 
-**2.** In the "Name Your File" field, type "index.html" Then, in the editor area, add your HTML code. 
+**2.** In the "Name Your File" field, type "index.html" then, add your HTML code to the editor area.  
 
 <img width="652" height="425" alt="Adding HTML" src="https://github.com/user-attachments/assets/77c08684-4caa-41b7-84aa-4bc7724ffff0" />
 
@@ -79,8 +79,8 @@ Here's an example of HTML code that you can easily copy and use.
 >_Figure 6: Navigating to Page Settings_
 
 **3.** Under the "Build and Deployment," section ensure selected settings are:
->Source: Deploy from a branch
->Branch: Main
+> Source: Deploy from a branch
+> Branch: Main
 
 Once verified, click "Save."
 
