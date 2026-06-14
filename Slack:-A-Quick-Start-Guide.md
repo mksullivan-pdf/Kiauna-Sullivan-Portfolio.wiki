@@ -23,10 +23,10 @@ Once complete, you will be directed to the home page.
 
 # Quick Set Up
 
-* **Update Your Profile:** Select your icon in the bottom left corner, then choose "Profile" to add or edit your profile picture, update your status, and modify other profile information.
+* **Update Your Profile:** Select your profile picture in the bottom left corner, then choose **"Profile"** to add or edit your profile picture, update your status, and modify other profile information.
 <img width="408" height="375" alt="PROFILE" src="https://github.com/user-attachments/assets/905e208f-33ff-4628-87d9-b781fd1c54f6" />
 
-* **Notification Preferences:** Select your icon again, "Preferences," then "Notifications." Here, you can customize your notification preferences, including when to reduce notifications and other personal settings.
+* **Notification Preferences:** Select your icon again, **"Preferences,"** then **"Notifications."** Here, you can customize your notification preferences, including when to reduce notifications and other personal settings.
 <img width="606" height="534" alt="NOTIFICATION" src="https://github.com/user-attachments/assets/4b70d8f3-18b0-4b47-89be-c4d7f22952f7" />
 
 # Messaging Basics
