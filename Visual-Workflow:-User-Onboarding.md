@@ -13,3 +13,5 @@ The chart above outlines the login and registration processes for a digital plat
 * **The Registration Happy Path:** A new user clicks "Sign Up," inputs an email and password that meet the 10-character minimum and include one special character, receives a verification email, and is automatically directed to their User Dashboard.
 
 * **The Registration Error Handling Path:** A new user provides a password that does not meet the 10-character minimum and the one special character requirement, triggering a system error message, *"Password must contain at least 10 characters and at least 1 special character. (!, @, #, $, %, &, *),"* and a visual loop directing them to try again.
+
+> *Written by M. Kiauna Sullivan. Connect with me via email, <kiauna.mks@gmail.com> or view my [resume](https://docs.google.com/document/d/1mbdLs_4MU1ptIrJImDKTw8meiPaoc0YBKLJX6KS74J0/edit?usp=sharing).*
