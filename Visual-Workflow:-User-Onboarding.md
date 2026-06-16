@@ -1,4 +1,4 @@
-<img width="1440" height="1080" alt="user-onboarding-flowchart" src="https://github.com/user-attachments/assets/9713c72a-102b-4f96-abde-5a2581e8ba6f" />
+<img width="1920" height="1080" alt="user-onboarding-flowchart" src="https://github.com/user-attachments/assets/df8d3bc3-86cf-423c-adf8-0db20d021f11" />
 
 ## Overview
 
