@@ -20,6 +20,6 @@ This repository contains three distinct documentation styles that highlight my s
 ## Contact & Professional Information
 
 * **Location:** Denver, CO
-* **Email:** <kiauna.mks@gmail.com>
+* **Email:** [kiauna.mks@gmail.com](mailto:kiauna.mks@gmail.com)
 * **Phone:** 904.651.4093
 * **Resume:** [M. Kiauna Sullivan Resume 2026](https://docs.google.com/document/d/1mbdLs_4MU1ptIrJImDKTw8meiPaoc0YBKLJX6KS74J0/edit?usp=sharing)
